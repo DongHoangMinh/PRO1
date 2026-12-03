@@ -24,8 +24,8 @@ EventGroupHandle_t system_event_group;
 #define MQTT_CONNECTED_BIT BIT1
 
 // Cấu hình Wifi
-#define WIFI_SSID "M"
-#define WIFI_PASS "12345678"
+#define WIFI_SSID "your-ssid"
+#define WIFI_PASS "your-password"
 #define WIFI_MAXIMUM_RETRY 1000
 
 // Cấu hình mqtt

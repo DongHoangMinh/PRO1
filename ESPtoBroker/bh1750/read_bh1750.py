@@ -1,3 +1,4 @@
+import os
 import serial
 import psycopg2
 from datetime import datetime
@@ -6,7 +7,7 @@ conn = psycopg2.connect(
     host="localhost",
     database="iotdb",
     user="postgres",
-    password="minhtinh"
+    password=os.environ.get("PGPASSWORD")
 )
 cur = conn.cursor()
 conn.commit()
