@@ -1,0 +1,8 @@
+build/
+managed_components/
+node_modules/
+sdkconfig.old
+__pycache__/
+*.pyc
+.vscode/
+.env

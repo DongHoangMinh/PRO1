@@ -16,11 +16,8 @@
   "description": "",
   "main": "main.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "mqtt": "node ./mqtt_data/mqtt_receivedata.js",
-    "db": "node ./Database/pg_insertdata.js",
-    "web": "node ./Web_Interface/main.js",
-    "start": "concurrently -n \"MQTT,DB,WEB\" -c \"cyan,yellow,magenta\" \"npm run mqtt\" \"npm run db\" \"npm run web\""
+    "start": "node ./Web_Interface/main.js",
+    "web": "node ./Web_Interface/main.js"
   },
   "author": "",
   "license": "ISC",
